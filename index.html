@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>SonoGuide</title><meta name="theme-color" content="#0b7285"><link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="SonoGuide">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+:root{--bg:#f4f7f8;--card:#fff;--ink:#14262d;--mut:#5a6f77;--line:#d8e2e5;--acc:#0b7285;--warn:#fff4db}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif;padding-bottom:76px}
+header{background:var(--acc);color:#fff;padding:12px 16px;position:sticky;top:0}header h1{margin:0;font-size:1.2rem}header div{font-size:.85rem}
+main{padding:4px 14px}h2{font-size:1.1rem}h3{font-size:1rem;margin:14px 0 4px}ul,ol{padding-left:20px}
+details,.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}summary{font-weight:600}
+.warn{background:var(--warn);border-radius:10px;padding:10px 12px;font-size:.88rem}.mut{color:var(--mut);font-size:.88rem}
+label{display:block;font-size:.88rem;color:var(--mut);margin-top:8px}input{width:100%;padding:10px;border-radius:8px;border:1px solid var(--line);font:inherit}
+output{display:block;margin-top:10px;font-weight:600;white-space:pre-line}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line)}
+nav button{flex:1;padding:14px 4px;border:0;background:none;color:var(--mut);font:600 15px system-ui}
+nav button[aria-selected=true]{color:var(--acc);box-shadow:inset 0 3px var(--acc)}
+.btn{width:100%;padding:12px;border:0;border-radius:10px;background:var(--acc);color:#fff;font:600 15px system-ui}
+.book{display:flex;gap:8px;align-items:center;border-top:1px solid var(--line);padding:8px 0;margin-top:8px}.book button{border:0;background:none;font:inherit;padding:6px;color:var(--ink)}.book .t{flex:1;text-align:left;overflow-wrap:anywhere}
+header{padding-top:calc(12px + env(safe-area-inset-top))}nav{padding-bottom:env(safe-area-inset-bottom)}body{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+</style></head><body>
+<header><h1>SonoGuide</h1><div>Obstetric · Abdominal · Doppler — v0.3</div></header>
+<main id="learn">
+<p class="warn">Educational draft. It does not diagnose. Verify every result and follow local protocols.</p>
+<details><summary>1. Ultrasound physics essentials</summary><ul>
+<li>The probe sends sound pulses and builds the image from returning echoes.</li>
+<li><b>Higher frequency</b>: better resolution, less depth. <b>Lower frequency</b>: deeper, less detail.</li>
+<li><b>Echogenicity</b>: anechoic (black: fluid), hypoechoic (darker), hyperechoic (bright: bone, gas, stones).</li>
+<li><b>Artifacts</b>: acoustic shadow (stones, bone), posterior enhancement (cysts), reverberation, mirror image.</li></ul></details>
+<details><summary>2. Machine and knobology</summary><h3>Probes</h3>
+<ul><li>Curvilinear (about 2–5 MHz): abdomen and obstetrics.</li><li>Linear (about 5–15 MHz): veins, superficial structures.</li><li>Endocavitary: early pregnancy and pelvis.</li><li>Phased array: heart and between ribs.</li></ul>
+<h3>Set up every scan in this order</h3><ol><li>Enter patient details, choose probe and preset.</li><li><b>Depth</b>: target fills most of the screen.</li><li><b>Focus</b>: at the level of the target.</li><li><b>Gain / TGC</b>: fluid black, tissue evenly grey.</li><li><b>Freeze</b>, measure, save.</li></ol></details>
+<details><summary>3. Scanning technique and safety</summary><ul>
+<li>Probe marker: towards the patient's head (longitudinal) or right side (transverse).</li>
+<li>Movements: slide, fan, rock, rotate, compress. Change one at a time.</li><li>See every organ in two planes.</li>
+<li><b>ALARA</b>: lowest output, shortest time. In pregnancy watch the thermal index (keep TI ≤ 1.0).</li>
+<li>Do not use spectral or colour Doppler on an early embryo without a clear indication; use M-mode for heart rate.</li></ul></details>
+<details><summary>4. First-trimester scan</summary><ol>
+<li>Is the pregnancy <b>inside</b> the uterus?</li><li>Is there cardiac activity?</li><li>How many embryos? Chorionicity if more than one.</li><li>Measure CRL for dating.</li><li>Check adnexa and free fluid.</li></ol>
+<p>Typical transvaginal milestones: gestational sac about 5 weeks, yolk sac about 5.5, embryo with heartbeat about 6.</p>
+<p>Suggests non-viability: CRL ≥ 7 mm with no heartbeat, or mean sac diameter ≥ 25 mm with no embryo. Confirm with a second operator or repeat scan.</p>
+<p class="warn">Positive pregnancy test with an empty uterus: consider ectopic pregnancy. Pain, instability or free fluid needs urgent referral.</p></details>
+<details><summary>5. Lower-limb DVT compression scan</summary><ol>
+<li>Linear probe, patient supine, hip slightly externally rotated, knee flexed.</li>
+<li>Transverse view of the common femoral vein; compress until the walls meet.</li>
+<li>Repeat at the popliteal vein behind the knee.</li><li>A vein that does <b>not fully collapse</b> suggests thrombosis.</li></ol>
+<p>A negative two-point scan does not exclude calf or segmental DVT. If suspicion remains, use D-dimer, a whole-leg scan or repeat in about 1 week.</p></details>
+<details><summary>6. Second-trimester anatomy (18–24 weeks)</summary>
+<h3>Start with</h3><ul><li>Fetal number, cardiac activity, presentation and situs.</li><li>Biometry: BPD, HC, AC, FL.</li></ul>
+<h3>Head and face</h3><ul><li>Intact skull, midline falx, cavum septi pellucidi.</li><li>Lateral ventricle atrium: normal below 10 mm.</li><li>Cerebellum and cisterna magna (2–10 mm).</li><li>Upper lip and orbits.</li></ul>
+<h3>Heart and chest</h3><ul><li>Heart on the left, four chambers, both outflow tracts, three-vessel trachea view. Rate 110–160 bpm.</li><li>Lungs and diaphragm.</li></ul>
+<h3>Abdomen, spine and limbs</h3><ul><li>Stomach on the left, both kidneys, bladder.</li><li>Intact cord insertion; three cord vessels.</li><li>Spine in sagittal and transverse views, skin intact.</li><li>All four limbs, hands and feet.</li></ul>
+<h3>Placenta and fluid</h3><ul><li>Placental edge less than 20 mm from internal os: low-lying; covering it: praevia. Rescan in third trimester.</li><li>Deepest vertical pocket: normal 2–8 cm.</li></ul>
+<p class="warn">Any abnormal or unclear view: refer for a detailed scan. A normal scan does not exclude all anomalies.</p></details>
+<h2>Abdomen and pelvis</h2>
+<details><summary>7. Liver, gallbladder and bile ducts</summary><ul><li>Fast at least 4 hours when possible. Curvilinear probe, subcostal and intercostal, supine and left decubitus.</li><li>Liver span at mid-clavicular line usually below about 16 cm. Compare echogenicity with right kidney: a much brighter liver suggests steatosis.</li><li>Nodular surface, coarse texture, ascites and splenomegaly suggest cirrhosis with portal hypertension.</li><li>Gallbladder wall ≤ 3 mm when distended. Main portal vein ≤ 13 mm.</li><li>CBD ≤ 6 mm; rises with age and after cholecystectomy (up to about 10 mm).</li><li>Stone: bright, shadowing, mobile. Polyp: no shadow, does not move.</li><li>Cholecystitis: stones plus sonographic Murphy sign; wall thickening, pericholecystic fluid.</li></ul><p class="warn">Dilated ducts with jaundice, fever or a focal liver mass needs referral.</p></details>
+<details><summary>8. Kidneys and bladder</summary><ul><li>Coronal flank approach; see each kidney in long and short axis. Scan with a moderately full bladder.</li><li>Adult kidney length about 9–12 cm. Small bright kidneys with thin cortex suggest chronic kidney disease.</li><li>Hydronephrosis: mild (pelvis and calyces slightly dilated), moderate (rounded calyces), severe (thinned cortex).</li><li>Stone: bright focus with shadow; colour twinkling helps. Ultrasound can miss ureteric stones.</li><li>Simple cyst: anechoic, thin smooth wall, posterior enhancement. Septa, solid parts or flow need referral.</li><li>Bladder volume (mL) ≈ length × width × height (cm) × 0.52.</li></ul><p class="warn">An obstructed kidney with fever is an emergency.</p></details>
+<details><summary>9. Spleen, pancreas and aorta</summary><ul><li>Spleen: left posterolateral intercostal view; length usually up to 12–13 cm.</li><li>Pancreas: transverse epigastric view using the splenic vein as landmark; gas often hides it. A normal scan does not exclude pancreatitis.</li><li>Aorta: measure outer wall to outer wall in transverse and longitudinal views. 3 cm or more is an aneurysm.</li></ul><p class="warn">Aneurysm with abdominal or back pain or shock: treat as rupture and refer at once.</p></details>
+<details><summary>10. Uterus and ovaries</summary><ul><li>Transabdominal with full bladder; transvaginal with empty bladder, with consent and a chaperone.</li><li>Endometrium varies with the cycle. In postmenopausal bleeding, 4 mm or less makes cancer unlikely; persistent bleeding still needs work-up.</li><li>Fibroids: well-defined hypoechoic or mixed masses; describe number, size and site.</li><li>Premenopausal simple follicle up to 3 cm is normal.</li><li>Solid parts, thick septa, papillae, strong flow or ascites raise concern for malignancy.</li><li>Torsion: enlarged painful ovary; preserved Doppler flow does not exclude it.</li></ul></details>
+<details><summary>11. FAST exam in trauma</summary><ul><li>Views: right upper quadrant (hepatorenal), left upper quadrant (splenorenal), pelvis, pericardium.</li><li>Free fluid appears black with sharp angles. Check the liver tip and above the spleen.</li><li>eFAST adds both lungs: absent sliding suggests pneumothorax.</li><li>Repeat the scan if the patient changes.</li></ul><p class="warn">A negative FAST does not exclude injury. An unstable patient with free fluid needs urgent surgical care.</p></details>
+<h2>Obstetrics, continued</h2>
+<details><summary>12. Growth, placenta and amniotic fluid</summary><ul><li>Plot EFW and AC on a chart; serial scans are usually at least 2–3 weeks apart.</li><li>Early FGR (&lt; 32 weeks): AC or EFW &lt; 3rd centile, or absent umbilical end-diastolic flow; or AC/EFW &lt; 10th with uterine or umbilical PI &gt; 95th centile.</li><li>Late FGR (≥ 32 weeks): AC or EFW &lt; 3rd centile; or two of: AC/EFW &lt; 10th, fall across more than 2 quartiles, CPR &lt; 5th or umbilical PI &gt; 95th.</li><li>Fluid: deepest pocket &lt; 2 cm is oligohydramnios, ≥ 8 cm polyhydramnios. AFI ≤ 5 cm low, ≥ 24 cm high.</li><li>These FGR definitions (Delphi consensus, 2016) apply to fetuses without congenital anomaly.</li></ul></details>
+<details><summary>13. Third-trimester bleeding and emergencies</summary><ul><li>Check cardiac activity, presentation, placental site and fluid.</li><li>Placenta praevia: placenta covers the internal os. Transvaginal scan by a trained operator is safe.</li><li>Abruption is a clinical diagnosis; ultrasound often misses it.</li><li>Suspected accreta (praevia with previous caesarean, lacunae, loss of clear zone): refer for planned delivery.</li></ul><p class="warn">No digital vaginal examination until praevia is excluded. Do not delay resuscitation or referral for imaging.</p></details>
+<h2>Doppler</h2>
+<details><summary>14. Doppler principles and settings</summary><ul><li>Angle of insonation below 60° for velocity measurement; errors rise steeply above it.</li><li>Colour scale too low causes aliasing; too high hides slow flow.</li><li>Keep the colour box small, gain just below noise, sample gate inside the vessel.</li><li>Record several uniform waveforms with no fetal breathing or movement.</li></ul></details>
+<details><summary>15. Umbilical, MCA and uterine arteries</summary><ul><li>Umbilical artery: free loop of cord. Resistance normally falls as pregnancy advances.</li><li>MCA: near circle of Willis, angle close to 0°, no probe pressure on the head. PSV &gt; 1.5 MoM suggests fetal anaemia.</li><li>CPR = MCA PI ÷ umbilical artery PI. A low value suggests redistribution.</li><li>Uterine arteries: where they cross the external iliac vessels. High PI (&gt; 95th centile) indicates raised risk of pre-eclampsia and FGR.</li></ul><p class="warn">Absent or reversed end-diastolic flow in the umbilical artery: urgent specialist referral.</p></details>
+</main>
+<main id="calc" hidden>
+<section class="card"><h2>Dating by LMP</h2><label for="lmp">First day of last period</label><input type="date" id="lmp"><output id="o1"></output></section>
+<section class="card"><h2>Dating by CRL</h2><label for="crl">CRL (mm), 5–84</label><input type="number" step="any" id="crl"><output id="o2"></output>
+<p class="mut">Robinson–Fleming. Change the LMP date if the difference exceeds 5 days (before 9+0 weeks) or 7 days (9+0 to 13+6).</p></section>
+<section class="card"><h2>Fetal biometry</h2>
+<label for="bpd">BPD (mm)</label><input type="number" step="any" id="bpd"><label for="hc">HC (mm)</label><input type="number" step="any" id="hc">
+<label for="ac">AC (mm)</label><input type="number" step="any" id="ac"><label for="fl">FL (mm)</label><input type="number" step="any" id="fl"><output id="o3"></output>
+<p class="mut">GA: Hadlock 1984. Weight: Hadlock 1985 (HC, AC, FL), often off by 10% or more. Do not re-date from late scans without clinical judgement.</p></section>
+<section class="card"><h2>Doppler indices</h2>
+<label for="psv">Peak systolic velocity</label><input type="number" step="any" id="psv"><label for="edv">End-diastolic velocity</label><input type="number" step="any" id="edv">
+<label for="mean">Time-averaged max velocity (for PI)</label><input type="number" step="any" id="mean"><output id="o4"></output>
+<p class="mut">Interpret against gestational-age charts for the vessel. Absent or reversed end-diastolic flow in the umbilical artery needs urgent specialist referral.</p></section>
+</main>
+<main id="road" hidden><div class="card"><h2>Curriculum</h2><p>✅ Lessons 1–3: Foundations<br>✅ Lessons 4, 6, 12, 13: Obstetrics<br>✅ Lessons 7–11: Abdomen, pelvis, trauma<br>✅ Lessons 5, 14, 15: Doppler</p>
+<p class="mut">Introductory summaries, not yet reviewed by an ultrasound specialist. Next: images, cases and self-test questions.</p></div></main>
+<main id="lib" hidden>
+<div class="card"><h2>My library</h2><p class="mut">Add PDF books saved on your phone. A copy is kept on this device only, for offline reading. Keep your originals: iOS may clear app data.</p>
+<button class="btn" id="add">＋ Add PDF books</button><input type="file" id="file" accept="application/pdf" multiple hidden><div id="books"></div></div>
+</main>
+<nav><button data-t="learn" aria-selected="true">Lessons</button><button data-t="calc" aria-selected="false">Calculators</button><button data-t="road" aria-selected="false">Curriculum</button><button data-t="lib" aria-selected="false">Library</button></nav>
+<script>
+const $=id=>document.getElementById(id),n=id=>parseFloat($(id).value);
+const wk=d=>{d=Math.round(d);return Math.floor(d/7)+'w '+(d%7)+'d'};
+const fmt=t=>new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+const R={bpd:[2,11],hc:[7,37],ac:[5,40],fl:[1,8.5]},ok=(k,x)=>x>=R[k][0]&&x<=R[k][1];
+function calc(){
+ const now=new Date(),today=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
+ const l=Date.parse($('lmp').value),days=(today-l)/864e5;
+ $('o1').textContent=isNaN(l)?'':(days<0||days>308)?'Check the date.':'GA today: '+wk(days)+'\nEDD: '+fmt(l+280*864e5);
+ const c=n('crl');let t='';
+ if(!isNaN(c)){if(c<5||c>84)t='CRL out of range.';else{const g=8.052*Math.sqrt(c)+23.73;t='GA: '+wk(g)+'\nEDD: '+fmt(today+(280-Math.round(g))*864e5)}}
+ $('o2').textContent=t;
+ const B=n('bpd')/10,H=n('hc')/10,A=n('ac')/10,F=n('fl')/10,r=[];
+ if(ok('bpd',B))r.push('BPD: '+wk(7*(9.54+1.482*B+.1676*B*B)));
+ if(ok('hc',H))r.push('HC: '+wk(7*(8.96+.54*H+.0003*H**3)));
+ if(ok('ac',A))r.push('AC: '+wk(7*(8.14+.753*A+.0036*A*A)));
+ if(ok('fl',F))r.push('FL: '+wk(7*(10.35+2.46*F+.17*F*F)));
+ if(ok('hc',H)&&ok('ac',A)&&ok('fl',F))r.push('Estimated weight: '+Math.round(10**(1.326-.00326*A*F+.0107*H+.0438*A+.158*F))+' g');
+ if(Object.keys(R).some(k=>$(k).value&&!ok(k,n(k)/10)))r.push('A value is out of range. Check units (mm).');
+ $('o3').textContent=r.join('\n');
+ const s=n('psv'),e=n('edv'),m=n('mean'),d=[];
+ if(s>0&&e>=0&&e<=s){d.push('RI: '+((s-e)/s).toFixed(2));d.push(e>0?'S/D: '+(s/e).toFixed(2):'Absent end-diastolic flow');if(m>0)d.push('PI: '+((s-e)/m).toFixed(2))}
+ $('o4').textContent=d.join('\n');
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x===b));['learn','calc','road','lib'].forEach(i=>$(i).hidden=i!==b.dataset.t);scrollTo(0,0)});
+document.addEventListener('input',calc);document.addEventListener('change',calc);
+const db=new Promise((ok,no)=>{const q=indexedDB.open('sonoguide',1);q.onupgradeneeded=()=>q.result.createObjectStore('books',{autoIncrement:true});q.onsuccess=()=>ok(q.result);q.onerror=()=>no(q.error)});
+async function tx(mode,fn){const d=await db;return new Promise((ok,no)=>{const t=d.transaction('books',mode),r=fn(t.objectStore('books'));t.oncomplete=()=>ok(r&&r.result);t.onerror=t.onabort=()=>no(t.error)})}
+function openBook(f){
+ const file=new File([f.blob],f.name,{type:'application/pdf'});
+ if(navigator.canShare&&navigator.canShare({files:[file]})){navigator.share({files:[file]}).catch(()=>{});return}
+ const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=f.name;a.click();
+}
+async function showBooks(){
+ const keys=await tx('readonly',s=>s.getAllKeys()),vals=await tx('readonly',s=>s.getAll());
+ const box=$('books');box.textContent='';
+ vals.map((v,i)=>({...v,key:keys[i]})).sort((a,b)=>a.name.localeCompare(b.name)).forEach(f=>{
+  const row=document.createElement('div');row.className='book';
+  const t=document.createElement('button');t.className='t';t.textContent='📕 '+f.name;t.onclick=()=>openBook(f);
+  const x=document.createElement('button');x.textContent='✕';x.setAttribute('aria-label','Remove from library');
+  x.onclick=async()=>{if(confirm('Remove this copy from the app?')){await tx('readwrite',s=>s.delete(f.key));showBooks()}};
+  row.append(t,x);box.append(row);
+ });
+}
+$('add').onclick=()=>$('file').click();
+$('file').onchange=async e=>{
+ try{for(const f of e.target.files)await tx('readwrite',s=>s.add({name:f.name,blob:f}))}
+ catch(err){alert('Could not save. The phone may be low on storage.')}
+ e.target.value='';navigator.storage&&navigator.storage.persist&&navigator.storage.persist();showBooks();
+};
+showBooks();
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+</script></body></html>
